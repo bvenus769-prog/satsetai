@@ -1,0 +1,29 @@
+Saya punya aplikasi web "SatSet Konten AI v2.0" (pembuat video AI, satu file HTML yang jalan di browser). File index.html terbaru saya lampirkan.
+
+ATURAN KERJA
+- Pelajari dulu file-nya. JANGAN ubah apa pun kecuali saya suruh.
+- JANGAN menulis ulang aplikasinya dari nol; lanjutkan file yang ada.
+- Perubahan untuk satu jenis video tidak boleh memengaruhi jenis video lain.
+- Kalau saya bertanya atau minta pendapat, diskusikan dulu dan tunggu saya setuju.
+- Jelaskan dengan bahasa Indonesia yang sederhana, dan katakan apa yang belum diuji.
+- Jangan simpan API key di dalam file.
+
+ISI APLIKASI
+4 langkah: Siapkan, Proses, Gambar, Render.
+Jenis video: Cerita/edukasi, Promo produk, Film pendek, Video klip lagu.
+
+FITUR YANG SUDAH DITAMBAHKAN (jangan dirusak)
+1. Pengaturan Jumlah klip (kosong = otomatis), ikut masuk ke prompt naskah.
+2. Tombol "Buka AI Studio Suara" mengarah ke https://gemini.google.com/share/d/13RSwEl85HbbXyuPQxxw49RwMmoNY_xWy?usp=sharing
+3. Cerita: tempat otomatis mengikuti narasi; di cek sinkron ada garis geser pada potongan suara dan tombol "Hapus semua" (suara, adegan, gambar; naskah tetap).
+4. Video klip lagu:
+   - Siapkan: judul, suasana, rekomendasi judul (dilipat), format, unggah dan potong lagu dengan gelombang suara, tempat, makna lagu, lirik, naskah penjelasan (opsional).
+   - Proses: lagu tidak dipercepat/dipotong jeda, suara pembahasan digabung dengan lagu sebagai latar (lagu diulang kalau kurang panjang).
+   - Gambar: prompt deskripsi adegan dari lirik dan naskah, prompt Canvas mengikuti gaya yang dipilih, panel Hasil klip (unggah banyak, mute/bersuara, volume, detik mulai, paskan kecepatan, geser lirik, hapus klip).
+5. Gaya gambar: tambahan Anime ninja dan Anime sihir (khusus cerita dan video klip), Dunia balok diganti nama menjadi Minecraft, banyak ikon gaya memakai gambar buatan saya.
+
+CATATAN
+- Mode Cinematic motor pernah dibuat lalu DIHAPUS. Jangan dibuat lagi kecuali saya minta.
+- Aplikasi dipasang di GitHub Pages dengan nama index.html.
+
+Sekarang baca file-nya, ringkas apa yang kamu temukan, lalu tunggu instruksi saya.
